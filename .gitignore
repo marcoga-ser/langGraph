@@ -1,0 +1,36 @@
+
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+# Ignoramos configuraciones personales, pero no las compartidas
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Bases de datos vectoriales
+chroma/
+docs/chroma/
+**/chroma/
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db
+
+docs/
